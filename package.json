@@ -1,0 +1,29 @@
+{
+  "name": "projeto_chat_socket",
+  "version": "1.0.0",
+  "description": "Projeto Chat com Socket",
+  "homepage": "https://github.com/tiagogdl/Projeto_chat_socket#readme",
+  "bugs": {
+    "url": "https://github.com/tiagogdl/Projeto_chat_socket/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tiagogdl/Projeto_chat_socket.git"
+  },
+  "license": "ISC",
+  "author": "Tiago Dias",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --import=tsx --watch src/server.ts"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3",
+    "socket.io-client": "^4.8.3"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "tsx": "^4.23.12"
+  }
+}
